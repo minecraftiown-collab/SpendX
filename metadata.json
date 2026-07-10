@@ -1,0 +1,6 @@
+{
+  "name": "SpendX",
+  "description": "A sleek, modern, and student-focused pocket money tracking and budgeting app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
